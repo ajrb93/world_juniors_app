@@ -118,7 +118,7 @@ def extract_game_stats(soup,url):
     return game_statistics
 
 def run_pipeline():
-    current_year = '2026'
+    current_year = '2027'
     schedule_list = extract_schedule_list(current_year)
     schedule_list = [x for x in schedule_list if "playbyplay" in x]
 
