@@ -18,7 +18,7 @@ jobs:
 
       - name: Install Dependencies
         run: |
-          pip install pandas numpy beautifulsoup4 playwright lxml
+          pip install pandas numpy beautifulsoup4 playwright lxml requests
           playwright install chromium
           playwright install-deps chromium
 
