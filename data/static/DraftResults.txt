@@ -234,7 +234,7 @@ year,fantasyplayer,game_start,name
 2026,Geoff,26,VESTERINEN Roope
 2027,Adrian,0,RESCHNY Cole
 2027,Adrian,0,GENBORG Eddie
-2027,Adrian,0,NESTRAIL Vaclav
+2027,Adrian,0,NESTRASIL Vaclav
 2027,Adrian,0,DUPONT Landon
 2027,Adrian,0,MRTKA Radim
 2027,Adrian,0,KOBLAR Tinus Luc
@@ -251,7 +251,7 @@ year,fantasyplayer,game_start,name
 2027,Tim,0,VERHOEFF Keaton
 2027,Tim,0,BERCHILD Mikey
 2027,Geoff,0,MARTIN Brady
-2027,Geoff,0,DESNOYERS Cole
+2027,Geoff,0,DESNOYERS Caleb
 2027,Geoff,0,WYTTENBACH Ethan
 2027,Geoff,0,RUDOLPH Daxon
 2027,Geoff,0,RADIVOJEVIC Luka
