@@ -3,7 +3,7 @@ game_id,team,pos,g,a,gwg,name,p,year,matchup,FP,j#,pim,ts,+/-,sog,ga,svs,minutes
 1,CZE,GK,0.0,0.0,0.0,ORSULAK Michal,0.0,2027,cze-nor,0.0,,,,,,,,,,,,,,,,,,,,,,
 1,CZE,D,0.0,0.0,0.0,MRTKA Radim,0.0,2027,cze-nor,0.0,,,,,,,,,,,,,,,,,,,,Adrian,0.0,Initial
 1,CZE,D,1.0,0.0,0.0,VANECEK Jakub,1.0,2027,cze-nor,1.5,,,,,,,,,,,,,,,,,,,,,,
-1,CZE,F,1.0,0.0,0.0,NESTRASIL Vaclav,1.0,2027,cze-nor,1.5,,,,,,,,,,,,,,,,,,,,,,
+1,CZE,F,1.0,0.0,0.0,NESTRASIL Vaclav,1.0,2027,cze-nor,1.5,,,,,,,,,,,,,,,,,,,,Adrian,0.0,Initial
 1,CZE,F,1.0,1.0,1.0,POLETIN Tomas,2.0,2027,cze-nor,5.5,,,,,,,,,,,,,,,,,,,,,,
 1,CZE,F,1.0,3.0,0.0,CIHAR Vojtech,4.0,2027,cze-nor,4.5,,,,,,,,,,,,,,,,,,,,AJ,0.0,Initial
 1,CZE,D,0.0,0.0,0.0,RUML Ondrej,0.0,2027,cze-nor,0.0,,,,,,,,,,,,,,,,,,,,,,
@@ -91,7 +91,7 @@ game_id,team,pos,g,a,gwg,name,p,year,matchup,FP,j#,pim,ts,+/-,sog,ga,svs,minutes
 3,CAN,GK,0.0,0.0,0.0,LACELLE William,0.0,2027,can-sui,0.0,,,,,,,,,,,,,,,,,,,,,,
 3,CAN,D,0.0,1.0,0.0,CARELS Carson,1.0,2027,can-sui,1.0,,,,,,,,,,,,,,,,,,,,,,
 3,CAN,D,1.0,1.0,0.0,DUPONT Landon,2.0,2027,can-sui,2.5,,,,,,,,,,,,,,,,,,,,Adrian,0.0,Initial
-3,CAN,F,1.0,1.0,0.0,DESNOYERS Caleb,2.0,2027,can-sui,2.5,,,,,,,,,,,,,,,,,,,,,,
+3,CAN,F,1.0,1.0,0.0,DESNOYERS Caleb,2.0,2027,can-sui,2.5,,,,,,,,,,,,,,,,,,,,Geoff,0.0,Initial
 3,CAN,F,0.0,1.0,0.0,RESCHNY Cole,1.0,2027,can-sui,1.0,,,,,,,,,,,,,,,,,,,,Adrian,0.0,Initial
 3,CAN,F,0.0,0.0,0.0,ZHILKIN Dima,0.0,2027,can-sui,0.0,,,,,,,,,,,,,,,,,,,,AJ,0.0,Initial
 3,CAN,D,0.0,1.0,0.0,REID Cameron,1.0,2027,can-sui,1.0,,,,,,,,,,,,,,,,,,,,,,
@@ -201,7 +201,7 @@ game_id,team,pos,g,a,gwg,name,p,year,matchup,FP,j#,pim,ts,+/-,sog,ga,svs,minutes
 5,CZE,GK,0.0,0.0,0.0,STEBETAK Ondrej,0.0,2027,lat-cze,0.0,,,,,,,,,,,,,,,,,,,,,,
 5,CZE,D,0.0,0.0,0.0,RUML Ondrej,0.0,2027,lat-cze,0.0,,,,,,,,,,,,,,,,,,,,,,
 5,CZE,D,0.0,0.0,0.0,VANECEK Jakub,0.0,2027,lat-cze,0.0,,,,,,,,,,,,,,,,,,,,,,
-5,CZE,F,1.0,0.0,0.0,NESTRASIL Vaclav,1.0,2027,lat-cze,1.5,,,,,,,,,,,,,,,,,,,,,,
+5,CZE,F,1.0,0.0,0.0,NESTRASIL Vaclav,1.0,2027,lat-cze,1.5,,,,,,,,,,,,,,,,,,,,Adrian,0.0,Initial
 5,CZE,F,0.0,0.0,0.0,POLETIN Tomas,0.0,2027,lat-cze,0.0,,,,,,,,,,,,,,,,,,,,,,
 5,CZE,F,0.0,1.0,0.0,CIHAR Vojtech,1.0,2027,lat-cze,1.0,,,,,,,,,,,,,,,,,,,,AJ,0.0,Initial
 5,CZE,D,0.0,0.0,0.0,DRAVECKY Vladimir,0.0,2027,lat-cze,0.0,,,,,,,,,,,,,,,,,,,,AJ,0.0,Initial
